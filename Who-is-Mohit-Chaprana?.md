@@ -1,4 +1,4 @@
-# Welcome to the GitHub Wiki of Mohit Chaprana 🚀
+# Mohit Chaprana 🚀
 
 ## Serial Entrepreneur, Tech Enthusiast, & Angel Investor 🌟
 
