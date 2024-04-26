@@ -8,5 +8,3 @@
 - [Let's Connect & Innovate Together](Connect)
 
 ---
-
-[Back to Top](#readme)
